@@ -1,9 +1,9 @@
 # Real Estate Price Prediction
 
 Решение соревнования по предсказанию стоимости недвижимости в рамках курса VK ML 2025 Spring.
-**Задача:** Регрессия (предсказание цены `price`).
-**Метрика:** MAE (Mean Absolute Error).
-Ссылка на соревнование: [Kaggle](https://www.kaggle.com/t/fc1b3d1685c24e77824d4a0a83c97bc0)
+* **Задача:** Регрессия (предсказание цены `price`).
+* **Метрика:** MAE (Mean Absolute Error).
+* Ссылка на соревнование: [Kaggle](https://www.kaggle.com/t/fc1b3d1685c24e77824d4a0a83c97bc0)
 
 ## Структура проекта
 
